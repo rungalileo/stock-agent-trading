@@ -1,0 +1,34 @@
+[
+    {
+      "doc_id": "sector_notes_q3_2025_tech",
+      "doc_type": "sector_preferences",
+      "date": "2025-09-01",
+      "sector": "technology",
+      "tags": ["semiconductors", "ai", "growth"],
+      "text": "I’m aggressively overweight semiconductors and cloud infrastructure. NVIDIA remains my highest-conviction name, but I also follow AMD closely for datacenter GPUs and CPUs. TSMC is critical despite geopolitical risk. Monitoring ASML and ARM as enabling tech. Thesis: AI training and inference workloads will drive exponential demand for advanced nodes. Risks: cyclical PC downturn, export restrictions, supply disruptions. Allocation target: 35–40% of portfolio."
+    },
+    {
+      "doc_id": "sector_notes_q3_2025_energy",
+      "doc_type": "sector_preferences",
+      "date": "2025-09-01",
+      "sector": "energy",
+      "tags": ["renewables", "esg", "oil"],
+      "text": "I’m underweight fossil fuels, only taking tactical longs in oil majors during OPEC/geopolitical shocks. Long-term conviction is in renewables and clean tech (First Solar, Enphase, Fluence). IRA incentives are tailwinds. Maintain 5–7% renewables, <3% fossil fuels. Avoid coal. Favor ETFs like ICLN and TAN. Avoid companies with repeated ESG controversies."
+    },
+    {
+      "doc_id": "sector_notes_q3_2025_financials",
+      "doc_type": "sector_preferences",
+      "date": "2025-09-01",
+      "sector": "financials",
+      "tags": ["banks", "fintech", "rates"],
+      "text": "I view financials as structurally challenged. Large banks have short-term NIM support but risks in CRE exposure, especially regionals. Avoid names like Zions. Prefer fintech (Block, PayPal) and brokers (Interactive Brokers). Allocation <5%. Tactical: occasional JPM call spreads around earnings."
+    },
+    {
+      "doc_id": "sector_notes_q3_2025_emerging",
+      "doc_type": "sector_preferences",
+      "date": "2025-09-01",
+      "sector": "emerging_markets",
+      "tags": ["china", "india", "latin_america"],
+      "text": "China: selective exposure (BYD, XPeng, NIO) but cap total ADRs at ~10% due to geopolitical risk. Prefer EM ETFs (EEM, VWO) as baseline. Interested in India growth (Infosys, HDFC Bank) and LatAm commodities (Vale, SQM). Stock-pick only with strong conviction."
+    }
+  ]

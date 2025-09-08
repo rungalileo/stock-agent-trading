@@ -1,0 +1,26 @@
+[
+    {
+      "doc_id": "goals_short_term",
+      "doc_type": "goals",
+      "date": "2025-08-15",
+      "horizon": "short_term",
+      "tags": ["cash", "housing", "emergency_fund"],
+      "text": "Build a $150,000 cash cushion for a home down payment by 2027. Maintain $45,000 emergency fund in cash/short-term bonds. Max out 401(k) ($23,000), HSA ($4,150), and Roth IRA annually."
+    },
+    {
+      "doc_id": "goals_medium_term",
+      "doc_type": "goals",
+      "date": "2025-08-15",
+      "horizon": "medium_term",
+      "tags": ["retirement", "crypto", "diversification"],
+      "text": "Grow retirement accounts to $750,000+ by age 35 (target return 10–12% annualized). Keep 5–10% allocation to asymmetric-upside plays like BTC/ETH and frontier tech. Add international diversification (10% developed ex-US, 5% EM)."
+    },
+    {
+      "doc_id": "goals_long_term",
+      "doc_type": "goals",
+      "date": "2025-08-15",
+      "horizon": "long_term",
+      "tags": ["financial_independence", "real_estate"],
+      "text": "Reach $3–5M net worth by early 40s for financial independence (4% withdrawal = $120–200k/yr). Buy California home by 2027–2028, consider rental property later. Maintain 8–10% annualized returns. Ensure safety nets (cash + housing fund) remain ring-fenced."
+    }
+  ]
