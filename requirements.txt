@@ -1,5 +1,5 @@
 langgraph==0.6.6
-pydantic-ai==0.7.5
+pydantic-ai==1.56.0
 galileo==1.17.0
 typing-extensions>=4.13.2
 langchain-tavily==0.2.11
